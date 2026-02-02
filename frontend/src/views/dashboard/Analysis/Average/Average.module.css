@@ -1,0 +1,52 @@
+.container {
+  border-radius: 10px;
+  padding: 3rem 2rem;
+  background-color: #0f0f0d;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2), 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.reviewcontainer {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.reviews h2 {
+  font-size: 1.5rem;
+  padding: 0;
+}
+
+.reviews p {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+@media (max-width: 1380px) {
+  .container {
+    padding: 3rem 2rem;
+    margin-left: 20px;
+  }
+  .reviews h2 {
+    font-size: 1.3rem;
+  }
+
+  .reviews p {
+    font-size: 1.2rem;
+    font-weight: bold;
+  }
+}
+
+@media (max-width: 680px) {
+  .container {
+    padding: 1.5rem 1rem;
+    margin: 0 15px 0 10px;
+  }
+  .reviews h2 {
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+  }
+
+  .reviews p {
+    font-size: 1.1rem;
+    font-weight: bold;
+  }
+}

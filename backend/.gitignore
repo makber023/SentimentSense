@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+uploads/
+.env
+backend/roman_Sentiment.pth
+backend/*.pth
+*.pth

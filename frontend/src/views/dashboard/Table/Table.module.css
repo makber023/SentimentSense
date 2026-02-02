@@ -1,0 +1,108 @@
+.box {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 5rem 1fr 5rem;
+}
+
+.container {
+  width: 100%;
+  grid-column: 2/3;
+}
+
+.btn {
+  text-decoration: underline !important;
+  color: #ebf1ff !important;
+  font-size: 1rem;
+}
+
+.activebtn {
+  color: #0083e7 !important;
+}
+
+.reviewheading {
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.reviewstab {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.singlereview {
+  padding: 15px 10px;
+  display: flex;
+  text-align: center;
+  align-items: center;
+  text-transform: capitalize;
+  font-size: 18px;
+  font-family: "Inter", sans-serif;
+  box-sizing: border-box;
+  border-radius: 7.5px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2), 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.underTable {
+  padding: 1rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.pagination {
+  display: flex;
+  justify-content: end;
+}
+
+@media (max-width: 1380px) {
+  .box {
+    grid-template-columns: 2rem 1fr 2rem;
+  }
+  .reviewstab {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+  .singlereview {
+    padding: 15px 10px;
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 998px) {
+  .box {
+    grid-template-columns: 2rem 1fr 2rem;
+  }
+  .reviewstab {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+  .singlereview {
+    padding: 12px 10px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 680px) {
+  .box {
+    grid-template-columns: 1rem 1fr 1rem;
+  }
+
+  .underTable {
+    padding: 0.2rem 0rem;
+    font-size: 0.8rem;
+    grid-template-columns: 1fr;
+  }
+  .pagination {
+    display: flex;
+    justify-content: center;
+  }
+  .reviewstab {
+    grid-template-columns: repeat(1, 1fr);
+    gap: 20px;
+  }
+  .singlereview {
+    margin: 0px 10px;
+    padding: 10px 10px;
+  }
+}

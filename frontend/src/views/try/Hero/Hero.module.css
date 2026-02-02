@@ -1,0 +1,137 @@
+.hero {
+  padding: 5rem 0;
+}
+
+.hero h1 {
+  font-size: 5rem;
+  text-align: center;
+}
+
+.hero h2 {
+  font-size: 1.5rem;
+  text-align: center;
+}
+
+.inputheading {
+  text-align: center;
+  margin-top: 4rem;
+  font-size: 2rem;
+}
+
+.or {
+  text-align: center;
+  margin: 1.5rem;
+  font-size: 2rem;
+}
+
+.inputcontainer {
+  display: flex;
+  justify-content: center;
+}
+
+.inputstyle {
+  width: 50%;
+  margin: 1rem;
+  padding: 1rem;
+  border-radius: 5px;
+  font-size: 1rem;
+  outline: none;
+  color: #0c0c09;
+  border: 1px solid #ebf1ff;
+  background-color: #ebf1ff;
+}
+
+.buttondiv {
+  display: flex;
+  justify-content: center;
+}
+.button {
+  font-size: 1.2rem;
+  padding: 0.4rem 2.5rem;
+  border-radius: 5px;
+  background-color: #476c9b;
+  border: 1px solid #476c9b;
+  color: white; /* Add text color for better visibility */
+}
+
+.file {
+  display: flex;
+  justify-content: center;
+  margin: 1rem;
+}
+
+.file p {
+  text-align: center;
+}
+
+@media (max-width: 1380px) {
+  .hero h1 {
+    font-size: 4rem;
+  }
+  .inputstyle {
+    width: 70%;
+  }
+}
+
+@media (max-width: 998px) {
+  .hero {
+    padding: 2.5rem 0;
+  }
+
+  .hero h1 {
+    font-size: 2.7rem;
+    margin-bottom: 0.5rem;
+  }
+  .inputstyle {
+    width: 80%;
+    padding: 0.7rem;
+  }
+
+  .hero h2 {
+    font-size: 1.2rem;
+  }
+
+  .inputheading {
+    font-size: 1.5rem;
+  }
+
+  .or {
+    font-size: 1.5rem;
+  }
+
+  .button {
+    font-size: 1rem;
+    padding: 0.4rem 2rem;
+  }
+
+  .file {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 680px) {
+  .inputstyle {
+    width: 90%;
+    padding: 0.5rem;
+    font-size: 0.8rem;
+  }
+
+  .hero h2 {
+    font-size: 1rem;
+  }
+
+  .inputheading {
+    font-size: 1.5rem;
+    margin-top: 1.5rem;
+  }
+
+  .or {
+    font-size: 1rem;
+    margin: 0.75rem;
+  }
+
+  .button {
+    font-size: 0.8rem;
+    padding: 0.4rem 1.5rem;
+  }
+}

@@ -1,0 +1,141 @@
+.header {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 5rem 1fr 5fr 1fr 5rem;
+}
+
+.logo {
+  grid-column: 2/3;
+}
+
+/* Menu */
+
+.menu {
+  grid-column: 3/4;
+}
+
+.menu ul {
+  height: 100%;
+  align-items: center;
+  display: grid;
+  grid-template-columns: 4fr repeat(4, 2fr);
+}
+
+.menu ul li {
+  text-align: center;
+  list-style: none;
+}
+
+.menu ul li:first-child {
+  grid-column: 2/3;
+}
+
+.menu ul li a {
+  text-decoration: none;
+  font-size: 1.2rem;
+  transition: 0.5s;
+}
+
+.dropdownmenu a {
+  text-decoration: none;
+}
+
+/* Button */
+
+.button {
+  grid-column: 4/5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.button button {
+  font-size: 1.2rem;
+  padding: 7px 25px;
+  border-radius: 5px;
+  background-color: #0c0c09;
+  border: 1px solid #476c9b;
+  transition: background-color 0.5s ease;
+}
+
+.button button:hover {
+  background-color: #476c9b;
+}
+
+.button .dropdownmenu {
+  display: none;
+}
+
+/* Responsive Css Style */
+@media (max-width: 1380px) {
+  .header {
+    grid-template-columns: 2rem 2fr 3fr 1fr 2rem;
+  }
+
+  .menu ul {
+    grid-template-columns: 1fr repeat(4, 2fr);
+  }
+}
+
+@media (max-width: 998px) {
+  .logo img {
+    width: 30vh;
+  }
+
+  .menu {
+    display: none;
+  }
+
+  .mobilemenu {
+    grid-column: 2/4;
+    position: relative;
+    z-index: 99;
+  }
+
+  .mobilemenu {
+    background-color: #181812;
+    height: 10rem;
+    padding: 0.5rem 0rem 0.5rem 2rem;
+    border-radius: 10px;
+    display: grid;
+    grid-column: 2/5;
+    align-items: center;
+    transition: all 1s linear;
+    transform-origin: top;
+    box-shadow: 0px 0px 20px 5px rgba(0, 0, 0, 0.5);
+  }
+
+  .mobilemenu ul {
+    display: flex;
+    justify-content: space-around;
+    flex-direction: column;
+    align-items: start;
+  }
+
+  .mobilemenu ul li:first-child {
+    transition-delay: 0.2s;
+  }
+
+  .button {
+    grid-row: 1/2;
+    grid-column: 3/5;
+    justify-content: end;
+    padding-right: 1rem;
+    transition: all 2s linear;
+  }
+
+  .button button {
+    display: none;
+  }
+
+  .button .dropdownmenu {
+    display: block;
+  }
+}
+
+@media (max-width: 680px) {
+  .mobilemenu {
+    margin: 0rem 1rem;
+    grid-column: 1/6;
+  }
+}

@@ -1,0 +1,49 @@
+.box {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 20rem 1fr 20rem;
+}
+.container {
+  width: 100%;
+  grid-column: 2/3;
+}
+
+.headerRow {
+  display: grid;
+  grid-template-columns: 8fr 2fr;
+  padding: 1.2rem;
+  font-size: 1.5rem;
+  background-color: #121618;
+  border-top-right-radius: 15px;
+  border-top-left-radius: 15px;
+}
+
+.Review {
+  grid-column: 1/2;
+  margin-left: 10px;
+}
+
+.sentiment {
+  grid-column: 2/3;
+  text-align: end;
+  margin-right: 20px;
+}
+
+.results {
+  display: grid;
+  grid-template-columns: 8fr 2fr;
+  padding: 1rem 1.8rem;
+  font-size: 1.2rem;
+  background-color: #2c363b;
+}
+
+.sentimentresult {
+  text-align: end;
+  margin-right: 20px;
+}
+
+.signin {
+  margin-top: 3rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}

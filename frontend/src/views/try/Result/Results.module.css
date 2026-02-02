@@ -1,0 +1,185 @@
+.box {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 15rem 1fr 15rem;
+}
+
+.container {
+  grid-column: 2/3;
+  padding: 1rem;
+  font-size: 1.8rem;
+  display: grid;
+  grid-template-columns: 8fr 2fr;
+}
+
+.container p {
+  font-family: "Quicksand", sans-serif;
+}
+
+.Review {
+  grid-column: 1/2;
+}
+
+.Review p {
+  font-size: 2rem;
+}
+
+.Review p:first-child {
+  font-weight: bold;
+  margin-right: 20px;
+  color: #6490ca;
+}
+
+.sentiment {
+  grid-column: 2/3;
+}
+
+.sentiment p {
+  font-size: 2rem;
+}
+
+.sentiment p:first-child {
+  font-weight: bold;
+  margin-right: 10px;
+  color: #6490ca;
+}
+
+.picture {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.picture img {
+  max-width: 700px;
+  width: 100%;
+}
+
+.signin {
+  background-color: #bbd5ed;
+  padding-top: 5rem;
+  padding-bottom: 4rem;
+  margin: 1rem 0;
+  text-align: center;
+  font-weight: bold;
+}
+
+.signin p {
+  font-family: "Quicksand", sans-serif;
+  font-size: 1.5rem;
+  margin-bottom: 5px;
+  color: #0c0c09;
+}
+.signin a {
+  font-family: "Quicksand", sans-serif;
+  color: #476c9b;
+  text-decoration: none;
+}
+
+.signin p:first-child {
+  font-size: 4rem;
+  margin-bottom: 2rem;
+}
+
+@media (max-width: 1380px) {
+  .box {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 5rem 1fr 5rem;
+  }
+  .signin {
+    padding-top: 3rem;
+    padding-bottom: 2.5rem;
+    margin: 1rem 0;
+  }
+
+  .signin p {
+    font-size: 1.25rem;
+    margin-bottom: 5px;
+    color: #0c0c09;
+  }
+
+  .signin p:first-child {
+    font-size: 3rem;
+    margin-bottom: 2rem;
+  }
+  .Review p {
+    font-size: 1.5rem;
+  }
+  .sentiment p {
+    font-size: 1.5rem;
+  }
+}
+
+@media (max-width: 998px) {
+  .box {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 2rem 1fr 2rem;
+  }
+  .container {
+    padding: 1rem;
+    font-size: 1.2rem;
+    grid-template-columns: 7fr 3fr;
+  }
+
+  .signin {
+    padding: 0 1.5rem;
+    padding-top: 2.5rem;
+    padding-bottom: 2rem;
+    margin: 1rem 0;
+  }
+
+  .signin p {
+    font-size: 1rem;
+    margin-bottom: 5px;
+    color: #0c0c09;
+  }
+
+  .signin p:first-child {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+  }
+  .Review p {
+    font-size: 1.2rem;
+  }
+  .sentiment p {
+    font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 680px) {
+  .box {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 0rem 1fr 0rem;
+  }
+  .container {
+    padding: 0.7rem;
+    font-size: 1rem;
+    grid-template-columns: 8fr 4fr;
+  }
+
+  .signin {
+    padding-top: 2.5rem;
+    padding-bottom: 2rem;
+    margin: 1rem 0;
+  }
+
+  .signin p {
+    font-size: 0.8rem;
+    margin-bottom: 5px;
+    color: #0c0c09;
+  }
+
+  .signin p:first-child {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+  }
+  .Review p {
+    font-size: 1rem;
+  }
+  .sentiment p {
+    font-size: 1rem;
+  }
+}

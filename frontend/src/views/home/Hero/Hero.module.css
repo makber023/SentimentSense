@@ -1,0 +1,152 @@
+.hero {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 6fr 3fr 1fr;
+}
+
+.text {
+  grid-column: 2/3;
+  margin: auto;
+}
+
+.text h2 {
+  font-size: 1.5rem;
+  font-weight: 400;
+  letter-spacing: 0.6rem;
+  text-transform: uppercase;
+}
+
+.text h1 {
+  font-size: 5rem;
+  letter-spacing: 0.3rem;
+}
+.text p {
+  font-size: 1.2rem;
+  letter-spacing: 0.1rem;
+}
+
+.text button {
+  font-size: 1.5rem;
+  padding: 0.55rem 3rem;
+  margin-top: 1rem;
+  border-radius: 5px;
+  background-color: #476c9b;
+  border: 1px solid #476c9b;
+}
+
+.pic {
+  grid-column: 3/4;
+  display: flex;
+  justify-content: center;
+}
+
+.pic img {
+  width: 600px;
+  width: 40vw;
+}
+
+@media (max-width: 1380px) {
+  .hero {
+    grid-template-columns: 1fr 6fr 3fr 1fr;
+  }
+
+  .text h2 {
+    font-size: 1.2rem;
+    letter-spacing: 0.3rem;
+  }
+
+  .text h1 {
+    font-size: 4rem;
+    letter-spacing: 0.3rem;
+  }
+  .text p {
+    font-size: 1rem;
+    letter-spacing: 0.1rem;
+  }
+
+  .text button {
+    font-size: 1.2rem;
+    padding: 0.4rem 2rem;
+    margin-top: 0.7rem;
+  }
+
+  .pic img {
+    width: 30vw;
+  }
+}
+
+@media (max-width: 998px) {
+  .hero {
+    grid-template-columns: 0fr 6fr 3fr 0fr;
+    margin: 1.2rem 0;
+  }
+
+  .text {
+    padding-left: 5vw;
+  }
+
+  .text h2 {
+    font-size: 1rem;
+    letter-spacing: 0.2rem;
+  }
+
+  .text h1 {
+    font-size: 3rem;
+    letter-spacing: 0.3rem;
+  }
+  .text p {
+    font-size: 0.8rem;
+    letter-spacing: 0.1rem;
+  }
+
+  .text button {
+    font-size: 1rem;
+    padding: 0.3rem 1.4rem;
+  }
+}
+
+/* ... (previous CSS code) ... */
+
+@media (max-width: 680px) {
+  .hero {
+    width: 100%;
+    margin: 1.5rem 0;
+    grid-template-columns: 1fr;
+  }
+
+  .text {
+    padding: 0 0 0 5vw;
+    grid-column: 1/2;
+    z-index: 1;
+  }
+
+  .text h2 {
+    font-size: 0.8rem;
+    letter-spacing: 0.1rem;
+  }
+
+  .text h1 {
+    font-size: 2.4rem;
+    letter-spacing: 0.2rem;
+  }
+  .text p {
+    font-size: 0.8rem;
+    letter-spacing: 0rem;
+  }
+
+  .text button {
+    font-size: 1rem;
+    padding: 0.3rem 1.4rem;
+  }
+
+  .pic {
+    grid-column: 1/2;
+    position: static;
+    margin-left: auto;
+    margin-top: -4rem;
+  }
+
+  .pic img {
+    width: 40vw;
+  }
+}

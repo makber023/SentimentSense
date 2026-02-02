@@ -1,0 +1,45 @@
+.container {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+}
+
+.txt {
+  display: flex;
+  flex-direction: column; /* Display labels in a column */
+}
+
+.colorlabel {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px; /* Adjust the margin as needed */
+}
+
+.colorsquare {
+  width: 20px; /* Adjust the size of the color square */
+  height: 20px; /* Make it square */
+  border-radius: 5px; /* Add border radius */
+  margin-right: 10px; /* Adjust the spacing between square and label */
+}
+
+.labeltext {
+  font-size: 1.2rem;
+}
+
+@media (max-width: 680px) {
+  .container {
+    grid-template-columns: 1fr;
+  }
+
+  .txt {
+    margin-left: 1.5rem;
+  }
+
+  .labeltext {
+    font-size: 1rem;
+  }
+  .chart {
+    display: flex;
+    justify-content: center;
+  }
+}
